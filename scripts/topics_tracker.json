@@ -1,5 +1,5 @@
 {
-  "next_index": 37,
+  "next_index": 38,
   "published": [
     {
       "index": 0,
@@ -222,6 +222,12 @@
       "topic": "How to maintain a clean home between professional visits in Logan, UT",
       "file": "2026-11-16-how-to-maintain-a-clean-home-between-professional-visits-in-logan-ut.md",
       "date": "2026-11-16"
+    },
+    {
+      "index": 37,
+      "topic": "Window washing season in Cache Valley: when is the best time to schedule?",
+      "file": "2026-11-24-window-washing-season-in-cache-valley-when-is-the-best-time-to-schedule.md",
+      "date": "2026-11-24"
     }
   ]
 }
