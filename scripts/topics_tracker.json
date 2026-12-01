@@ -1,5 +1,5 @@
 {
-  "next_index": 38,
+  "next_index": 39,
   "published": [
     {
       "index": 0,
@@ -228,6 +228,12 @@
       "topic": "Window washing season in Cache Valley: when is the best time to schedule?",
       "file": "2026-11-24-window-washing-season-in-cache-valley-when-is-the-best-time-to-schedule.md",
       "date": "2026-11-24"
+    },
+    {
+      "index": 38,
+      "topic": "Why recurring cleaning customers in Logan save more money than one-time clients",
+      "file": "2026-12-01-why-recurring-cleaning-customers-in-logan-save-more-money-than-one-time-clients.md",
+      "date": "2026-12-01"
     }
   ]
 }
