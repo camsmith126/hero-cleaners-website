@@ -1,5 +1,5 @@
 {
-  "next_index": 39,
+  "next_index": 40,
   "published": [
     {
       "index": 0,
@@ -234,6 +234,12 @@
       "topic": "Why recurring cleaning customers in Logan save more money than one-time clients",
       "file": "2026-12-01-why-recurring-cleaning-customers-in-logan-save-more-money-than-one-time-clients.md",
       "date": "2026-12-01"
+    },
+    {
+      "index": 39,
+      "topic": "How to find a cleaning service that respects your home and privacy in Cache Valley",
+      "file": "2026-12-08-how-to-find-a-cleaning-service-that-respects-your-home-and-privacy-in-cache-vall.md",
+      "date": "2026-12-08"
     }
   ]
 }
