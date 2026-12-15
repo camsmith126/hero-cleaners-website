@@ -1,5 +1,5 @@
 {
-  "next_index": 40,
+  "next_index": 41,
   "published": [
     {
       "index": 0,
@@ -240,6 +240,12 @@
       "topic": "How to find a cleaning service that respects your home and privacy in Cache Valley",
       "file": "2026-12-08-how-to-find-a-cleaning-service-that-respects-your-home-and-privacy-in-cache-vall.md",
       "date": "2026-12-08"
+    },
+    {
+      "index": 40,
+      "topic": "The importance of insured and licensed cleaning professionals in Logan, UT",
+      "file": "2026-12-15-the-importance-of-insured-and-licensed-cleaning-professionals-in-logan-ut.md",
+      "date": "2026-12-15"
     }
   ]
 }
