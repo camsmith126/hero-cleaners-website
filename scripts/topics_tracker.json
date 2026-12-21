@@ -1,5 +1,5 @@
 {
-  "next_index": 41,
+  "next_index": 42,
   "published": [
     {
       "index": 0,
@@ -246,6 +246,12 @@
       "topic": "The importance of insured and licensed cleaning professionals in Logan, UT",
       "file": "2026-12-15-the-importance-of-insured-and-licensed-cleaning-professionals-in-logan-ut.md",
       "date": "2026-12-15"
+    },
+    {
+      "index": 41,
+      "topic": "What to ask before hiring a house cleaner in Cache Valley",
+      "file": "2026-12-21-what-to-ask-before-hiring-a-house-cleaner-in-cache-valley.md",
+      "date": "2026-12-21"
     }
   ]
 }
